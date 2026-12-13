@@ -14,13 +14,13 @@
     --text: #ffffff;
     --muted: rgba(255, 255, 255, 0.62);
     --muted-2: rgba(255, 255, 255, 0.45);
-    --accent: #4c7799;
-    --accent-dark: #2f506b;
-    --accent-soft: rgba(76, 119, 153, 0.12);
+    --accent: #d57a42;
+    --accent-dark: #a75a2b;
+    --accent-soft: rgba(213, 122, 66, 0.12);
     --accent-text: #ffffff;
-    --accent-deep: #172938;
-    --accent-glow: rgba(76, 119, 153, 0.45);
-    --accent-line: rgba(76, 119, 153, 0.38);
+    --accent-deep: #743c1a;
+    --accent-glow: rgba(213, 122, 66, 0.45);
+    --accent-line: rgba(213, 122, 66, 0.38);
     --star: #ffc53d;
     --radius: 14px;
     --radius-lg: 18px;
@@ -47,7 +47,7 @@ body {
 
 img { max-width: 100%; display: block; }
 a { color: var(--accent); text-decoration: none; transition: color .2s; }
-a:hover { color: #6492b7; }
+a:hover { color: #f39357; }
 h1, h2, h3, h4 { margin: 0; font-weight: 700; letter-spacing: -0.02em; }
 p { margin: 0 0 1em; }
 ul { margin: 0; padding: 0; list-style: none; }
@@ -104,7 +104,7 @@ button { font-family: inherit; }
     transition: all .22s var(--ease);
 }
 .btn-accent { background: var(--accent); color: #ffffff; }
-.btn-accent:hover { background: #6492b7; color: #ffffff; transform: translateY(-1px); }
+.btn-accent:hover { background: #f39357; color: #ffffff; transform: translateY(-1px); }
 .btn-outline { border-color: var(--accent-line); color: var(--text); background: transparent; }
 .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
 .btn-white { background: #fff; color: #141414; }
@@ -289,7 +289,7 @@ button { font-family: inherit; }
     transition: all .25s var(--ease);
 }
 .pop-card:hover { border-color: var(--accent-line); transform: translateY(-2px); color: #fff; }
-.pop-card.is-active { border-color: var(--accent); background: rgba(76, 119, 153, .10); }
+.pop-card.is-active { border-color: var(--accent); background: rgba(213, 122, 66, .10); }
 .pop-card .pop-tag {
     display: inline-flex;
     align-items: center;
@@ -569,7 +569,7 @@ button { font-family: inherit; }
     color: var(--accent-text);
     box-shadow: none;
 }
-.flickity-button:hover { background: #6492b7; color: var(--accent-text); }
+.flickity-button:hover { background: #f39357; color: var(--accent-text); }
 .flickity-button:focus { box-shadow: 0 0 0 2px #141414, 0 0 0 4px var(--accent); }
 .flickity-prev-next-button.previous { left: -8px; }
 .flickity-prev-next-button.next { right: -8px; }
@@ -633,9 +633,9 @@ button { font-family: inherit; }
     align-items: center;
     gap: 32px;
     padding: 26px 32px;
-    border: 1px solid rgba(76, 119, 153, .22);
+    border: 1px solid rgba(213, 122, 66, .22);
     border-radius: var(--radius-lg);
-    background: rgba(76, 119, 153, .07);
+    background: rgba(213, 122, 66, .07);
 }
 .cta-panel h3 { font-size: 18px; color: var(--accent); line-height: 1.35; flex-shrink: 0; }
 .cta-panel p { flex: 1; margin: 0; font-size: 14px; color: var(--muted); }
@@ -701,7 +701,7 @@ button { font-family: inherit; }
     transition: border-color .2s, box-shadow .2s;
 }
 .form-control::placeholder { color: rgba(255,255,255,.38); }
-.form-control:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(76, 119, 153, .14); }
+.form-control:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(213, 122, 66, .14); }
 .form-control.is-invalid { border-color: #ff5a5a; }
 select.form-control { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23888' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; padding-right: 42px; }
 textarea.form-control { resize: vertical; min-height: 84px; }
@@ -713,7 +713,7 @@ textarea.form-control { resize: vertical; min-height: 84px; }
     padding: 26px;
     border: 1px solid var(--accent-line);
     border-radius: 12px;
-    background: rgba(76, 119, 153, .08);
+    background: rgba(213, 122, 66, .08);
     text-align: center;
 }
 .form-success h4 { font-size: 19px; margin-bottom: 8px; color: var(--accent); }
@@ -759,7 +759,7 @@ textarea.form-control { resize: vertical; min-height: 84px; }
 }
 .footer-col li { margin-bottom: 9px; }
 .footer-col a { color: #141414; font-size: 14px; }
-.footer-col a:hover { color: #172938; }
+.footer-col a:hover { color: #743c1a; }
 .footer-contact { display: block; margin-bottom: 9px; color: #141414; font-size: 14px; }
 .footer-contact strong { font-size: 16px; }
 .footer-bottom {
@@ -911,7 +911,7 @@ textarea.form-control { resize: vertical; min-height: 84px; }
     position: relative;
     padding: 54px 0 46px;
     background:
-        radial-gradient(700px 320px at 15% 0%, rgba(76, 119, 153, .12), transparent 70%),
+        radial-gradient(700px 320px at 15% 0%, rgba(213, 122, 66, .12), transparent 70%),
         linear-gradient(180deg, #171717 0%, var(--bg) 100%);
     border-bottom: 1px solid var(--line);
 }
@@ -986,7 +986,7 @@ section[id], div[id="booking"] { scroll-margin-top: 86px; }
     border-bottom: 1px solid var(--line);
     transition: background .2s, padding .2s;
 }
-.price-row:hover { background: linear-gradient(90deg, rgba(76, 119, 153, .06), transparent); padding-left: 14px; }
+.price-row:hover { background: linear-gradient(90deg, rgba(213, 122, 66, .06), transparent); padding-left: 14px; }
 .price-name { font-size: 17px; font-weight: 600; }
 .price-name span { display: block; font-size: 13px; font-weight: 400; color: var(--muted); margin-top: 2px; }
 .price-time { font-size: 13px; color: var(--muted-2); white-space: nowrap; }
@@ -1020,14 +1020,14 @@ section[id], div[id="booking"] { scroll-margin-top: 86px; }
 .price-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 14px; }
 
 .price-row:hover .price-value { text-decoration: underline; text-underline-offset: 4px; }
-.price-row:hover { border-color: rgba(76, 119, 153, .35); }
+.price-row:hover { border-color: rgba(213, 122, 66, .35); }
 
 /* Подсветка формы, к которой перешли по клику */
 .booking-card.flash { animation: bookingFlash 1.4s var(--ease); }
 @keyframes bookingFlash {
-    0%   { box-shadow: 0 0 0 0 rgba(76, 119, 153, .55); border-color: var(--accent); }
-    70%  { box-shadow: 0 0 0 14px rgba(76, 119, 153, 0); border-color: var(--accent); }
-    100% { box-shadow: 0 0 0 14px rgba(76, 119, 153, 0); }
+    0%   { box-shadow: 0 0 0 0 rgba(213, 122, 66, .55); border-color: var(--accent); }
+    70%  { box-shadow: 0 0 0 14px rgba(213, 122, 66, 0); border-color: var(--accent); }
+    100% { box-shadow: 0 0 0 14px rgba(213, 122, 66, 0); }
 }
 
 @media (max-width: 640px) {
